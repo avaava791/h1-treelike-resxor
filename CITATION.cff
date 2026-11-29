@@ -1,13 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Exponential lower bound for tree-like Res(⊕) refutations of sparse linear systems with errors encoded by a counter"
-version: 0.1.0
+version: "0.1.1"
 date-released: 2026-11-29
 authors:
   - alias: avaava791
-license:
-  - Apache-2.0
-  - CC-BY-4.0
+license: CC-BY-4.0
 keywords:
   - proof complexity
   - resolution over parities
