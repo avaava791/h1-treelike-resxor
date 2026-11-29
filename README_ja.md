@@ -1,5 +1,7 @@
 # 誤りつきの疎な線形方程式系＋カウンタの 3-CNF に対する tree-like Res(⊕) の下界
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644947.svg)](https://doi.org/10.5281/zenodo.24644947)
+
 著者：avaava791。版 0.1.0。未査読。
 英語版：[README.md](README.md)。原稿（`manuscript.md`）は日本語で、冒頭に英語の要旨と「主張と状態」の表がある。
 
@@ -56,3 +58,5 @@ lake env lean ../PrintAxioms.lean   # lean/AXIOMS.md と同じ出力になるは
 
 ## ライセンス
 Lean のソースとスクリプト（`lean/`・`scripts/`・`records/**/*.py`）は Apache-2.0（`LICENSE`）。原稿と文書（`manuscript.md`・全ての `*.md`・`records/` のコードでないファイル）は CC BY 4.0（`LICENSE-TEXT`）。重なる場合は、コードのファイル（`*.lean`・`*.py`・`*.sh`・`*.toml`・設定の `*.json`）は Apache-2.0、文書（`*.md`）は CC BY 4.0、スクリプトが出したデータとログ（`*.out`・`*.log`・出力の `*.json`・`*.jsonl`）は CC BY 4.0。
+
+Zenodo に保存：この版（v0.1.1）の DOI [10.5281/zenodo.24644947](https://doi.org/10.5281/zenodo.24644947)、全ての版の DOI [10.5281/zenodo.24644946](https://doi.org/10.5281/zenodo.24644946)。

@@ -1,5 +1,7 @@
 # Tree-like Res(⊕) lower bound for sparse linear systems with errors, encoded with a counter
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644947.svg)](https://doi.org/10.5281/zenodo.24644947)
+
 Author: avaava791. Version 0.1.0. Not peer-reviewed.
 Japanese version: [README_ja.md](README_ja.md). The manuscript (`manuscript.md`) is in Japanese, with an English abstract and an English claims table at the top.
 
@@ -60,3 +62,5 @@ See `CITATION.cff`. Suggested: avaava791, *Exponential lower bound for tree-like
 
 ## License
 Lean sources and scripts (`lean/`, `scripts/`, `records/**/*.py`): Apache-2.0 (`LICENSE`). Manuscript and documentation (`manuscript.md`, all `*.md` files, and the non-code files of `records/`): CC BY 4.0 (`LICENSE-TEXT`). Where the two overlap, code files (`*.lean`, `*.py`, `*.sh`, `*.toml`, `*.json` configuration) are under Apache-2.0 and text files (`*.md`) are under CC BY 4.0; data and logs produced by the scripts (`*.out`, `*.log`, `*.json` outputs, `*.jsonl`) are under CC BY 4.0.
+
+Archived on Zenodo: this version (v0.1.1), DOI [10.5281/zenodo.24644947](https://doi.org/10.5281/zenodo.24644947); all versions, DOI [10.5281/zenodo.24644946](https://doi.org/10.5281/zenodo.24644946).
