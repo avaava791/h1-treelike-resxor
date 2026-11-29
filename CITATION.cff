@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Exponential lower bound for tree-like Res(⊕) refutations of sparse linear systems with errors encoded by a counter"
+version: 0.1.0
+date-released: 2026-11-29
+authors:
+  - alias: avaava791
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - proof complexity
+  - resolution over parities
+  - Res(⊕)
+  - parity decision trees
+  - tree-like lower bounds
+  - sparse linear systems
+  - Lean 4
+abstract: >-
+  For a (3,6)-regular sparse matrix A over F_2 with m' = 2n rows and a right-hand
+  side b, let F be the 3-CNF (full-adder tree counter) stating that some x has
+  wt(Ax+b) <= t. Every tree-like Res(⊕) refutation of F has size greater than
+  2^(floor(D_*/2)-2) (Theorem TL), and for a random A, D_* >= floor(0.3B') with
+  probability 1 - O(1/n^2) (Theorem H, computer-assisted), giving 2^(0.015n - O(1)).
+  Unsatisfiability of F is not proved. The final summations in the computer-assisted part of Theorem H
+  were not independently checked. Not peer-reviewed. Prepared with Anthropic's Claude.

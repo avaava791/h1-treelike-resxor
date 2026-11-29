@@ -1,0 +1,25 @@
+== C1 brute force ==
+n=2 w=2: #even 6-subsets = 452, [x^6]g^n = 452
+n=3 w=2: #even 6-subsets = 4728, [x^6]g^n = 4728
+n=3 w=4: #even 12-subsets = 4728, [x^12]g^n = 4728
+n=4 w=2: #even 6-subsets = 16204, [x^6]g^n = 16204
+
+== C3 ==
+n=1000: n^2*sum A_w = 3290.39381 ; n^2*sum RHS = 3476.77597
+   w=4: n^2 A=2309.2367 n^2 RHS=2377.2622; w=6: n^2 A=585.8274 n^2 RHS=627.7509; w=8: n^2 A=219.5605 n^2 RHS=249.1161; w=10: n^2 A=108.7958 n^2 RHS=132.9608; w=12: n^2 A=66.9733 n^2 RHS=89.6860
+n=1001: n^2*sum A_w = 3288.81069 ; n^2*sum RHS = 3474.73638
+n=1500: n^2*sum A_w = 2849.98987 ; n^2*sum RHS = 2929.87442
+n=2000: n^2*sum A_w = 2683.69609 ; n^2*sum RHS = 2733.64598
+n=10000: n^2*sum A_w = 2381.33459 ; n^2*sum RHS = 2388.51373
+n=100000: n^2*sum A_w = 2326.68520 ; n^2*sum RHS = 2327.36244
+   w=4: n^2 A=2320.7269 n^2 RHS=2321.4001; w=6: n^2 A=5.9356 n^2 RHS=5.9397; w=8: n^2 A=0.0225 n^2 RHS=0.0225; w=10: n^2 A=0.0001 n^2 RHS=0.0001; w=12: n^2 A=0.0000 n^2 RHS=0.0000
+n^2*sum RHS nonincreasing on checked n: True
+exact n^2*sum RHS at n=1000 as decimal: 3476.775974 (claimed bound 3477)
+
+== C4 ==
+exact check n=1400 w=14: ln A exact=-12.2502220769 float=-12.2502220770 claim=-9.507507
+exact check n=2000 w=20: ln A exact=-16.8648610160 float=-16.8648610160 claim=-13.819013
+exact check n=3000 w=30: ln A exact=-24.4635447737 float=-24.4635447737 claim=-21.004327
+n=1400: max over sampled w of [ln A_w - ln claim] so far = -2.74271 (at n=1400, w=14); at w=14: -2.7427, per (w/2): -0.39182
+n=2000: max over sampled w of [ln A_w - ln claim] so far = -2.72453 (at n=2000, w=14); at w=20: -3.0458, per (w/2): -0.30458
+exit 124

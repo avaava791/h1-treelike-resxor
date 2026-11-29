@@ -1,0 +1,16 @@
+# 著者：avaava791
+# 定理TL の文。Mathlib を git の固定の commit で参照
+name = "TLStatement"
+version = "0.1.0"
+defaultTargets = ["TL"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "TL"

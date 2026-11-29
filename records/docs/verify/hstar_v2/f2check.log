@@ -1,0 +1,10 @@
+n=1400 exact: min over w of logRHS-logA = 2.7428 at w=14
+n=1600 exact: min over w of logRHS-logA = 2.7352 at w=14
+n=2000 exact: min over w of logRHS-logA = 2.7246 at w=14
+n=5000 exact: min over w of logRHS-logA = 2.6993 at w=14
+n=20000 exact: min over w of logRHS-logA = 2.6866 at w=14
+n=100000 float: min logRHS-logA = 2.6833 at w=14 (494 values of w)
+n=1000000 float: min logRHS-logA = 2.6825 at w=14 (250 values of w)
+n=2000, w=20: effective constant (2/w)(logA-log sqrt3)-log(w/n) = 2.86361  (claim 3.1682; leading ln62.5-1=3.13517)
+n=20000, w=200: effective constant (2/w)(logA-log sqrt3)-log(w/n) = 3.08796  (claim 3.1682; leading ln62.5-1=3.13517)
+all asserts passed; worst margin (2.68664886545632, (20000, 14))

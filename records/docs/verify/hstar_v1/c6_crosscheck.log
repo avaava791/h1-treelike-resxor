@@ -1,0 +1,7 @@
+coarse max inf Psi = -0.005286 at kappa=0.300 omega=0.0195
+refined max inf Psi = -0.0052848 at kappa=0.3000 omega=0.01960
+kappa=0.0: max over omega grid = -0.096961
+kappa=0.1: max over omega grid = -0.012861
+kappa=0.2: max over omega grid = -0.011163
+kappa=0.3: max over omega grid = -0.005315
+exit 0

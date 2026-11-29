@@ -1,0 +1,12 @@
+Copyright 2026 avaava791
+
+The manuscript and documentation in this repository (manuscript.md, README.md,
+README_ja.md, verify_notes.md, records/, and all other *.md files) are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+To view a copy of this license, visit
+https://creativecommons.org/licenses/by/4.0/
+(legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+
+The Lean sources (lean/) and the scripts (scripts/, records/**/*.py) are licensed
+under the Apache License, Version 2.0; see the file LICENSE.

@@ -1,0 +1,4 @@
+threshold -0.005
+accepted boxes 46200 failed boxes 0 max depth 18
+max certified upper bound over all boxes: -0.0050000 box (0.281875, 0.2825, 0.0159375, 0.016015625, 0.05773545625628806, 0.013486457782197446)
+time 122.7s

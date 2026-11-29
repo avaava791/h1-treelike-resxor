@@ -1,0 +1,30 @@
+== C2: crude neighbour bound M <= 720n p1 + 8(2n-1)K p2 ; condition (1+eta)M/(1-(1+eta)p1) <= ln(1+eta)
+1000 n*eta=40.173668 n*M=20.058834 n*lhs=20.864671 n*ln(1+eta)=39.387688 ok=True L(n)=0.005467402477
+1001 n*eta=40.173494 n*M=20.058775 n*lhs=20.863802 n*ln(1+eta)=39.388286 ok=True L(n)=0.005468550299
+1500 n*eta=40.115704 n*M=20.039235 n*lhs=20.57516 n*ln(1+eta)=39.588657 ok=True L(n)=0.005863316805
+2000 n*eta=40.08675 n*M=20.029431 n*lhs=20.430888 n*ln(1+eta)=39.690302 ok=True L(n)=0.006071303146
+10000 n*eta=40.017337 n*M=20.005888 n*lhs=20.085947 n*ln(1+eta)=39.93748 ok=True L(n)=0.006599314548
+1000000 n*eta=40.000173 n*M=20.000059 n*lhs=20.000859 n*ln(1+eta)=39.999373 ok=True L(n)=0.006736547141
+1000000000 n*eta=40.0 n*M=20.0 n*lhs=20.000001 n*ln(1+eta)=39.999999 ok=True L(n)=0.006737945599
+
+== C4: analytic constant  c_B = 3ln5-ln2-1 + 2t/(1-t) + 2/(2n-w),  t=w/(2n)<=0.005, n>=1000
+3ln5-ln2-1 = 3.1351665567423552  worst c_B <= 3.1462218331242644  (claim 3.1682)  slack per w/2 = 0.021978166875735727
+0.5*ln3 = 0.5493061443340549  excess over 0.5493 = 6.144334054880574e-06
+n=1400 w=14: lnA=-12.250222  analytic bound=-9.669275  claim=-9.507507
+n=2000 w=20: lnA=-16.864861  analytic bound=-14.047963  claim=-13.819013
+n=3000 w=14: lnA=-17.552914  analytic bound=-15.044551  claim=-14.842488
+n=3000 w=30: lnA=-24.463545  analytic bound=-21.346814  claim=-21.004327
+n=5000 w=50: lnA=-39.513082  analytic bound=-35.945612  claim=-35.374399
+
+large-n check via saddle bound  ln A_w <= lnC(2n,w)-lnC(6n,3w)+inf_x[n ln g(x)-3w ln x]:
+  n=10000 w=14: effective constant of saddle bound = 3.132986 (claim 3.1682)
+  n=10000 w=100: effective constant of saddle bound = 3.125593 (claim 3.1682)
+  n=100000 w=14: effective constant of saddle bound = 3.134184 (claim 3.1682)
+  n=100000 w=100: effective constant of saddle bound = 3.134199 (claim 3.1682)
+  n=100000 w=1000: effective constant of saddle bound = 3.125609 (claim 3.1682)
+  n=1000000 w=14: effective constant of saddle bound = 3.134304 (claim 3.1682)
+  n=1000000 w=1000: effective constant of saddle bound = 3.134216 (claim 3.1682)
+  n=1000000 w=10000: effective constant of saddle bound = 3.12561 (claim 3.1682)
+  n=100000000 w=14: effective constant of saddle bound = 3.134317 (claim 3.1682)
+  n=100000000 w=100000: effective constant of saddle bound = 3.134216 (claim 3.1682)
+  n=100000000 w=1000000: effective constant of saddle bound = 3.12561 (claim 3.1682)

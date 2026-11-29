@@ -1,0 +1,5 @@
+n=3 type1: total=1620 (180n^2=1620), seat0=180 (60n=180), stub0=180 (60n=180)
+n=3 type2 per pair: brute=972000 K=972000;  per pair with stub0=324000; over all pairs=4860000, formula C(2n,2)K/n=4860000, bound C(2n,2)*6*(6n)^2*750=21870000
+n=4 type1: total=2880 (180n^2=2880), seat0=240 (60n=240), stub0=240 (60n=240)
+n=4 type2 per pair: brute=3888000 K=3888000;  per pair with stub0=972000; over all pairs=27216000, formula C(2n,2)K/n=27216000, bound C(2n,2)*6*(6n)^2*750=72576000
+MC n=1000, T=400: mean type1=4.8375 (S1=5.0008), mean type2=0.0150 (S2=0.0069)
