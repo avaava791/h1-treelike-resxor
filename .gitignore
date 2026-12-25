@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
 .lake/
-lean/src/.lake/
+**/lean/src/.lake/
